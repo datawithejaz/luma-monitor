@@ -2192,11 +2192,23 @@
     "first_seen_at": "2026-10-20T01:49:48.958Z",
     "first_alerted_at": "2026-10-20T01:49:50.856Z"
   },
+  "evt-D3x7qf8i4tA5FXH": {
+    "name": "Sports, Fitness & Wellness Networking London | Founders & Investors",
+    "host": "Networx London - Connect & Grow",
+    "first_seen_at": "2026-11-28T21:12:52.977Z",
+    "first_alerted_at": "2026-11-28T21:12:54.649Z"
+  },
   "evt-D5YrbHkz5mgWFrn": {
     "name": "AI Research Foundry London: Session 02 - Generative Design in AI for Science",
     "host": "Personal",
     "first_seen_at": "2026-11-25T03:47:48.476Z",
     "first_alerted_at": "2026-11-25T03:47:50.503Z"
+  },
+  "evt-D8l7bgT8qRiOyQ1": {
+    "name": "From Spreadsheets to Agents: A Finance Leaders' Hackathon",
+    "host": "Alfrd",
+    "first_seen_at": "2026-11-28T21:12:52.977Z",
+    "first_alerted_at": "2026-11-28T21:12:54.649Z"
   },
   "evt-d9bnPQfdE9UczCt": {
     "name": "⚡ Build Your Own Cyberdeck: A Hands-On Electronics Workshop",
@@ -2556,6 +2568,12 @@
     "host": "L&D Shakers London",
     "first_seen_at": "2026-10-03T21:31:20.107Z",
     "first_alerted_at": "2026-10-03T21:31:21.889Z"
+  },
+  "evt-eOPf5flluqigsWm": {
+    "name": "Startup & Innovation Networking London | Founders & Entrepreneurs",
+    "host": "Networx London - Connect & Grow",
+    "first_seen_at": "2026-11-28T21:12:52.977Z",
+    "first_alerted_at": "2026-11-28T21:12:54.649Z"
   },
   "evt-Epz5d3vKT0L6NgR": {
     "name": "AI & Social Salon",
@@ -3107,6 +3125,11 @@
     "name": "TRD: London Startups Operator RunClub & Social",
     "first_seen_at": "2026-09-03T14:40:35.705Z",
     "first_alerted_at": "2026-09-03T14:40:37.812Z"
+  },
+  "evt-GetZm3lc7J4GQC6": {
+    "name": "Startup Funding & Networking: VCs, Angels & Founders",
+    "host": "Networx London - Connect & Grow",
+    "first_seen_at": "2026-11-28T21:12:52.977Z"
   },
   "evt-gfW6CghIh0BC5Pt": {
     "name": "Designing the Modern Real Estate Tech Stack: Unifying Building Operations to Drive Portfolio Performance - Roundtable",
@@ -5567,6 +5590,12 @@
     "first_seen_at": "2026-08-18T17:46:19.403Z",
     "first_alerted_at": "2026-08-18T17:46:24.012Z"
   },
+  "evt-PGWwGT29Y78lgsA": {
+    "name": "ALFRD Hackathon: Building the financial infrastructure of tomorrow",
+    "host": "Alfrd",
+    "first_seen_at": "2026-11-28T21:12:52.977Z",
+    "first_alerted_at": "2026-11-28T21:12:54.649Z"
+  },
   "evt-phbfIWJUF3u4ZLh": {
     "name": "build fridays london - work on your startup alongside others (bring laptop)",
     "host": "AI BEAVERS",
@@ -6128,6 +6157,12 @@
     "host": "Backbone",
     "first_seen_at": "2026-10-14T20:55:37.609Z",
     "first_alerted_at": "2026-10-14T20:55:41.126Z"
+  },
+  "evt-rtu0V2xbHd7CmSC": {
+    "name": "Biotech, Pharma & Life Sciences Networking London | Founders & Investors",
+    "host": "Networx London - Connect & Grow",
+    "first_seen_at": "2026-11-28T21:12:52.977Z",
+    "first_alerted_at": "2026-11-28T21:12:54.649Z"
   },
   "evt-RU9nlt8VC53fFfD": {
     "name": "funded founders coworking + pizza night (ft AI Agents workshop)",
@@ -6749,6 +6784,12 @@
     "first_seen_at": "2026-07-05T20:01:15.022Z",
     "first_alerted_at": "2026-07-05T20:01:16.788Z"
   },
+  "evt-TxI8t8AU1Dbx7hA": {
+    "name": "Rooftop Business Networking London | Founders, Finance & Tech Professionals",
+    "host": "Networx London - Connect & Grow",
+    "first_seen_at": "2026-11-28T21:12:52.977Z",
+    "first_alerted_at": "2026-11-28T21:12:54.649Z"
+  },
   "evt-TxiSjYbxeRyPG3P": {
     "name": "2026 MassChallenge UK Halftime - Cohort Social [Optional]",
     "host": "MassChallenge UK 2026 Early-Stage Accelerator",
@@ -7029,6 +7070,12 @@
     "host": "Grishin Robotics VC",
     "first_seen_at": "2026-11-05T18:03:57.672Z",
     "first_alerted_at": "2026-11-05T18:03:59.765Z"
+  },
+  "evt-V1zECpZqi5MXMHD": {
+    "name": "Christmas Market and Lights Walk",
+    "host": "London TCK Home Meetups",
+    "first_seen_at": "2026-11-28T21:12:52.977Z",
+    "first_alerted_at": "2026-11-28T21:12:54.649Z"
   },
   "evt-V3dHoziA9AhS6IC": {
     "name": "LLM London Social Meetup November: The Flying Horse Pub near Liverpool Street",
@@ -8215,6 +8262,12 @@
     "host": "Socure",
     "first_seen_at": "2026-11-02T20:17:11.458Z",
     "first_alerted_at": "2026-11-02T20:17:12.796Z"
+  },
+  "evt-zSftNsJ820bchnj": {
+    "name": "Rooftop Property Networking London | Investors & Real Estate Leaders",
+    "host": "Networx London - Connect & Grow",
+    "first_seen_at": "2026-11-28T21:12:52.977Z",
+    "first_alerted_at": "2026-11-28T21:12:54.649Z"
   },
   "evt-ZSumqyLCLiayDFf": {
     "name": "Staying Ahead of the Curve: Policy & Compliance in Audiovisual AI",
