@@ -210,6 +210,11 @@
     "first_seen_at": "2026-10-13T18:28:43.922Z",
     "first_alerted_at": "2026-10-13T18:28:46.174Z"
   },
+  "evt-1ni285OM7AZAfbw": {
+    "name": "The Startup Stroll",
+    "host": "The Startup Stroll",
+    "first_seen_at": "2026-11-29T18:44:23.381Z"
+  },
   "evt-1OBcPHFt8LZFVHE": {
     "name": "TRD: London Startups Operator RunClub & Social",
     "host": "The Run Down: Operators Runclub",
@@ -5785,6 +5790,11 @@
     "first_seen_at": "2026-09-11T21:18:48.727Z",
     "first_alerted_at": "2026-09-11T21:18:49.839Z"
   },
+  "evt-QBhEf2ed6soZ4Mb": {
+    "name": "The Startup Stroll",
+    "host": "The Startup Stroll",
+    "first_seen_at": "2026-11-29T18:44:23.381Z"
+  },
   "evt-qe19TdTAFlgiLWi": {
     "name": "Startups, Entrepreneurship & Innovation Networking for Founders & Pro",
     "host": "Networx London - Connect & Grow",
@@ -6957,6 +6967,12 @@
     "name": "Peer Suite | Women's Networking Morning",
     "first_seen_at": "2026-07-05T20:01:15.022Z",
     "first_alerted_at": "2026-07-05T20:01:16.788Z"
+  },
+  "evt-uMBYHdTLYEFzfRY": {
+    "name": "Crafts Workshop",
+    "host": "KCL SynBioTech 2026/27",
+    "first_seen_at": "2026-11-29T18:44:23.381Z",
+    "first_alerted_at": "2026-11-29T18:44:24.588Z"
   },
   "evt-umsf6mg6yQnXIgG": {
     "name": "How to Win a Hackathon",
