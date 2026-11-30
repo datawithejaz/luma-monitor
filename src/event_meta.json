@@ -34,6 +34,12 @@
     "first_seen_at": "2026-10-08T16:53:37.104Z",
     "first_alerted_at": "2026-10-08T16:53:38.526Z"
   },
+  "evt-0EAyD4z0spdGz5T": {
+    "name": "Coffee Tasting & Claude: Build Your First AI Skill with Hermanos",
+    "host": "Living Room Labs",
+    "first_seen_at": "2026-11-30T22:28:58.214Z",
+    "first_alerted_at": "2026-11-30T22:29:00.339Z"
+  },
   "evt-0IYTXT7gbeBn9DA": {
     "name": "Build Across Chains: A Solana Builder Briefing, with NEAR Intents x Aurora Intents",
     "host": "NEAR Events",
@@ -140,6 +146,12 @@
     "name": "Economic Possibilities for our Grandchildren",
     "first_seen_at": "2026-09-02T23:10:06.267Z",
     "first_alerted_at": "2026-09-02T23:53:49.027Z"
+  },
+  "evt-19QNg1WNVkmHaJW": {
+    "name": "ABRC: PAINT & PLAY",
+    "host": "Personal",
+    "first_seen_at": "2026-11-30T22:28:58.214Z",
+    "first_alerted_at": "2026-11-30T22:29:00.339Z"
   },
   "evt-1APCJm4jcxkAiwD": {
     "name": "Founders vs VCs: Agent Wars",
@@ -724,6 +736,12 @@
     "host": "Superteam",
     "first_seen_at": "2026-09-08T13:34:30.167Z",
     "first_alerted_at": "2026-09-08T13:34:31.803Z"
+  },
+  "evt-5EN1qiNjkJAFLzV": {
+    "name": "The WFH Coffee Break ☕ for Female Founders, Freelancers & Creators",
+    "host": "Personal",
+    "first_seen_at": "2026-11-30T22:28:58.214Z",
+    "first_alerted_at": "2026-11-30T22:29:00.339Z"
   },
   "evt-5gEP7IXInRyTGMY": {
     "name": "UCL AI Society x NVIDIA - GTC Berlin Watch Party",
@@ -3973,6 +3991,12 @@
     "first_seen_at": "2026-11-03T09:48:49.030Z",
     "first_alerted_at": "2026-11-03T09:48:52.194Z"
   },
+  "evt-jGFI0pDaOGLFJLh": {
+    "name": "Nail Your Sales Review: Startup career Progression",
+    "host": "Jumpstart",
+    "first_seen_at": "2026-11-30T22:28:58.214Z",
+    "first_alerted_at": "2026-11-30T22:29:00.339Z"
+  },
   "evt-JGfKXylSdV2PzRd": {
     "name": "✨ Jingle & Mingle ✨ with Seapoint, Aether and Shuttle",
     "host": "Seapoint",
@@ -6486,6 +6510,12 @@
     "first_seen_at": "2026-10-15T16:50:58.743Z",
     "first_alerted_at": "2026-10-15T16:51:00.798Z"
   },
+  "evt-SXHh9yj1rfiAkeV": {
+    "name": "Deepline GTM + AI Lightning Talks - London - speakers from Legora, Attio, AssemblyGTM, Harness.io, and more!",
+    "host": "Deepline",
+    "first_seen_at": "2026-11-30T22:28:58.214Z",
+    "first_alerted_at": "2026-11-30T22:29:00.339Z"
+  },
   "evt-SxMlFjNFiDFqJjC": {
     "name": "GetFutureReady FinTech 5K Run",
     "host": "GetFutureReady Community",
@@ -7214,6 +7244,12 @@
     "host": "TableCrowd - dinners for entrepreneurs and startups",
     "first_seen_at": "2026-09-09T09:41:04.126Z",
     "first_alerted_at": "2026-09-09T09:41:05.951Z"
+  },
+  "evt-vMNdD0mWU3l6yHn": {
+    "name": "London AI breakfast",
+    "host": "MOXIE",
+    "first_seen_at": "2026-11-30T22:28:58.214Z",
+    "first_alerted_at": "2026-11-30T22:29:00.339Z"
   },
   "evt-vMO53ln65CLmZPu": {
     "name": "Ship & Chips: Open Tech/AI Demos",
