@@ -3708,6 +3708,12 @@
     "first_seen_at": "2026-10-15T12:01:51.914Z",
     "first_alerted_at": "2026-10-15T12:01:54.380Z"
   },
+  "evt-iddtCM4W6EINvdu": {
+    "name": "Cafe Bot London",
+    "host": "SpaceXSI for London, England",
+    "first_seen_at": "2026-12-01T11:06:48.928Z",
+    "first_alerted_at": "2026-12-01T11:06:51.619Z"
+  },
   "evt-iECz5OdwKEudAL0": {
     "name": "Reshaping Real Estate Portfolios: The Rise of Energy, Data Centres & New Assets - Roundtable",
     "host": "PropTech Connect Europe 2026",
@@ -5403,6 +5409,12 @@
     "first_seen_at": "2026-09-02T23:10:06.267Z",
     "first_alerted_at": "2026-09-02T23:53:49.027Z"
   },
+  "evt-oP4cBqplS9M7dwG": {
+    "name": "Agents After Dark - Black Hat Happy Hour",
+    "host": "Personal",
+    "first_seen_at": "2026-12-01T11:06:48.928Z",
+    "first_alerted_at": "2026-12-01T11:06:51.619Z"
+  },
   "evt-oPFX7v6j7WToqlA": {
     "name": "The Startup Stroll x FoundHers",
     "host": "The Startup Stroll",
@@ -6762,6 +6774,12 @@
     "host": "Personal",
     "first_seen_at": "2026-09-23T17:16:45.519Z",
     "first_alerted_at": "2026-09-23T17:16:46.568Z"
+  },
+  "evt-tsiNpFQyhfZx43a": {
+    "name": "London PyTorch meetup #29",
+    "host": "London PyTorch Meetup",
+    "first_seen_at": "2026-12-01T11:06:48.928Z",
+    "first_alerted_at": "2026-12-01T11:06:51.619Z"
   },
   "evt-tsw5NS786xEsdPW": {
     "name": "Humaans × Dust | AI in HR",
@@ -8382,6 +8400,12 @@
     "host": "The Startup Stroll",
     "first_seen_at": "2026-09-19T14:43:59.582Z",
     "first_alerted_at": "2026-09-19T14:44:00.793Z"
+  },
+  "evt-ZyKwbUPCySNUJuK": {
+    "name": "Central London | LON10: CCCL Turns 1",
+    "host": "Claude Community Events",
+    "first_seen_at": "2026-12-01T11:06:48.928Z",
+    "first_alerted_at": "2026-12-01T11:06:51.619Z"
   },
   "evt-zyPDNLKMFdvZciM": {
     "name": "Every Batman Needs an AI Agent | w/ Notion",
