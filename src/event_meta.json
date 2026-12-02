@@ -363,6 +363,12 @@
     "first_seen_at": "2026-11-12T00:58:22.764Z",
     "first_alerted_at": "2026-11-12T00:58:24.314Z"
   },
+  "evt-2Nyn5Wpk40lNkNt": {
+    "name": "Fireside Chat with Hermann Hauser: From ARM to Scaleup Europe",
+    "host": "Personal",
+    "first_seen_at": "2026-12-02T08:54:45.881Z",
+    "first_alerted_at": "2026-12-02T08:54:47.341Z"
+  },
   "evt-2PTxLKCyGiF87oC": {
     "name": "Scientist to Founder: London",
     "host": "Conception X",
@@ -865,6 +871,12 @@
     "host": "3Search London",
     "first_seen_at": "2026-09-08T04:40:49.937Z",
     "first_alerted_at": "2026-09-08T04:40:51.880Z"
+  },
+  "evt-6CvmMMdAX4MwIx2": {
+    "name": "AI with Python, Week 4: Make Predictions with AI",
+    "host": "KCL Tech",
+    "first_seen_at": "2026-12-02T08:54:45.881Z",
+    "first_alerted_at": "2026-12-02T08:54:47.341Z"
   },
   "evt-6DBrfDcs1mzgtNy": {
     "name": "CTOs Pitch Engineers",
@@ -4161,6 +4173,12 @@
     "host": "Encode Club",
     "first_seen_at": "2026-10-24T11:34:22.475Z",
     "first_alerted_at": "2026-10-24T11:34:24.097Z"
+  },
+  "evt-k1tDnp4luYAZzxG": {
+    "name": "Chill winter loops: sunday track + community coffee 💫 Intro to track for beginners",
+    "host": "KVITKA RC Events  | London",
+    "first_seen_at": "2026-12-02T08:54:45.881Z",
+    "first_alerted_at": "2026-12-02T08:54:47.341Z"
   },
   "evt-K2EEdhNqNBHbbIM": {
     "name": "Fin|Tech|Bio - Sandbox to Scale",
