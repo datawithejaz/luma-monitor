@@ -466,6 +466,12 @@
     "first_seen_at": "2026-10-30T20:49:53.068Z",
     "first_alerted_at": "2026-10-30T20:49:56.029Z"
   },
+  "evt-3hwrKF5KvNtIlYi": {
+    "name": "ABRC THEATRE TRIP: HAMLET HAIL TO THE THIEF",
+    "host": "Personal",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:06.624Z"
+  },
   "evt-3IvgVLdQNgh4yRe": {
     "name": "Executive Dinner: Retail Rewired: Turning AI & Data into Operational Advantage",
     "first_seen_at": "2026-07-05T20:01:15.022Z",
@@ -613,6 +619,12 @@
     "host": "Gradient Descending",
     "first_seen_at": "2026-09-05T13:01:56.119Z",
     "first_alerted_at": "2026-09-05T13:01:58.550Z"
+  },
+  "evt-4GTNoGgMGglD5Wf": {
+    "name": "KingsX Robotics Breakfast",
+    "host": "Personal",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:04.819Z"
   },
   "evt-4H8LEWGDXTRIPed": {
     "name": "TRD: London Startups Operator RunClub & Social",
@@ -1117,6 +1129,12 @@
     "first_seen_at": "2026-09-24T19:59:42.900Z",
     "first_alerted_at": "2026-09-24T19:59:43.966Z"
   },
+  "evt-8g8RZ3ELoyFcFgJ": {
+    "name": "Critical AI Conversation · Who pays for AI",
+    "host": "Personal",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:04.819Z"
+  },
   "evt-8H3UsfR5v3eJbBQ": {
     "name": "AI for Insurers: How Insurers Win with AI",
     "host": "Encode Club",
@@ -1190,6 +1208,12 @@
     "host": "Black Venture Network Events",
     "first_seen_at": "2026-11-30T00:51:24.478Z",
     "first_alerted_at": "2026-11-30T00:51:25.691Z"
+  },
+  "evt-8YJDUfsYF6LkS88": {
+    "name": "Founders AI social demos",
+    "host": "Founders AI social demos",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:06.624Z"
   },
   "evt-8yMPiBZCv2i0QWI": {
     "name": "London E-commerce & Consumer Brands Networking | Founders & Professionals",
@@ -1527,6 +1551,11 @@
     "name": "Invention Institutions After AI",
     "first_seen_at": "2026-07-25T22:31:07.403Z",
     "first_alerted_at": "2026-07-25T22:31:09.867Z"
+  },
+  "evt-AtayVblgKrFLEYa": {
+    "name": "Saturday Club",
+    "host": "Entrepreneurs First",
+    "first_seen_at": "2026-12-03T10:51:02.383Z"
   },
   "evt-aU1zU4jVP6c4Fo8": {
     "name": "Fin x Fyxer: Building AI Products that Scale",
@@ -3237,6 +3266,12 @@
     "first_seen_at": "2026-10-16T18:29:29.560Z",
     "first_alerted_at": "2026-10-16T18:29:31.116Z"
   },
+  "evt-GmU6yuAbFA49tZG": {
+    "name": "The Creators Pitch in partnership with CapCut | 180 SohoHouse | AI Film creators",
+    "host": "Create Connect Events",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:04.819Z"
+  },
   "evt-gNBbtsWHLjjqcud": {
     "name": "ML Breakthroughs Breakfast: ThAT x Prefrontal x Nebius",
     "host": "Thinking About Thinking",
@@ -4794,6 +4829,12 @@
     "first_seen_at": "2026-09-22T14:57:36.662Z",
     "first_alerted_at": "2026-09-22T14:57:37.639Z"
   },
+  "evt-MeRjmdHJOcYqPCk": {
+    "name": "ABRC FILMCLUB: THE HOLDOVERS",
+    "host": "Personal",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:06.624Z"
+  },
   "evt-Mg8cTA73zDAZnzT": {
     "name": "Tano Presents: Y2K internet cafe",
     "host": "Tano",
@@ -5534,6 +5575,12 @@
     "host": "Personal",
     "first_seen_at": "2026-10-29T19:45:14.551Z",
     "first_alerted_at": "2026-10-29T19:45:15.790Z"
+  },
+  "evt-oY9B0mSf7Tnn12h": {
+    "name": "IL Christmas Party + Subaita's Last Day",
+    "host": "IDEALondon",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:04.819Z"
   },
   "evt-Oye0S4kSwbdFZkx": {
     "name": "London Startup Operator RunClub & Social",
@@ -6637,6 +6684,12 @@
     "first_seen_at": "2026-11-24T10:18:52.687Z",
     "first_alerted_at": "2026-11-24T10:18:55.010Z"
   },
+  "evt-TBhi4Pj86JAGnLw": {
+    "name": "Exploring Opportunities in... Sports Tech",
+    "host": "London Venture Club",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:04.819Z"
+  },
   "evt-TBP1ArKG9I8f0VQ": {
     "name": "FemTech x IE Hackathon",
     "host": "Personal",
@@ -6725,6 +6778,12 @@
     "name": "build fridays london - work on your startup alongside others (bring laptop)",
     "first_seen_at": "2026-07-17T14:26:16.826Z",
     "first_alerted_at": "2026-07-17T14:26:18.804Z"
+  },
+  "evt-tk6YVPA1bHy4uJ1": {
+    "name": "Agentic investing | Hosted by Lightyear",
+    "host": "Personal",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:04.819Z"
   },
   "evt-tlJ1kEyDy1I2dEI": {
     "name": "House London! #4 | Data Hackathon",
@@ -7068,6 +7127,12 @@
     "name": "DEEPTECH LONDON",
     "first_seen_at": "2026-07-14T23:09:20.778Z",
     "first_alerted_at": "2026-07-14T23:09:22.356Z"
+  },
+  "evt-UnKTCY87YzbNGZX": {
+    "name": "LFG Progress Salon: Christmas Drinks & The Year Ahead",
+    "host": "LFG",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:06.624Z"
   },
   "evt-UNT0kF9MpKmMHru": {
     "name": "Antidote Tech 5-a-side",
@@ -7562,6 +7627,12 @@
     "first_seen_at": "2026-09-08T04:40:49.937Z",
     "first_alerted_at": "2026-09-08T04:40:51.880Z"
   },
+  "evt-WrndfYjedYe0dE0": {
+    "name": "Algosoup FDE Hackathon",
+    "host": "Personal",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:04.819Z"
+  },
   "evt-WSgaHpa1NFVWwXG": {
     "name": "Newspeak House Faculty Dinner 2026",
     "host": "Newspeak House",
@@ -7663,6 +7734,12 @@
     "host": "Rare Founders Calendar",
     "first_seen_at": "2026-09-25T15:44:00.372Z",
     "first_alerted_at": "2026-09-25T15:44:02.961Z"
+  },
+  "evt-X6RpJwCu1LT00Bs": {
+    "name": "Hack the Heck: AI Hacking Hackathon",
+    "host": "CodeWall Events",
+    "first_seen_at": "2026-12-03T10:51:02.383Z",
+    "first_alerted_at": "2026-12-03T10:51:04.819Z"
   },
   "evt-X6STMkQ7sBlwuZS": {
     "name": "Capital & Castling: Chess Night for the Startup Community",
