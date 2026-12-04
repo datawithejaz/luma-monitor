@@ -659,6 +659,12 @@
       "auto_apply": true
     },
     {
+      "api_id": "cal-cv816PW6bxfYMVP",
+      "slug": "openrouter",
+      "name": "OpenRouter Events",
+      "reason": "User subscription"
+    },
+    {
       "api_id": "cal-tCpFUIvEWStz3eC",
       "slug": "OpenSourceIRL",
       "name": "OpenSourceIRL",

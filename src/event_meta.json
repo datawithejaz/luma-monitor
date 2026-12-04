@@ -6097,6 +6097,12 @@
     "first_seen_at": "2026-07-09T16:41:58.357Z",
     "first_alerted_at": "2026-07-09T16:42:00.295Z"
   },
+  "evt-qYeDivF1S2ztxbB": {
+    "name": "build night #4",
+    "host": "Deen Developers",
+    "first_seen_at": "2026-12-04T16:05:58.095Z",
+    "first_alerted_at": "2026-12-04T16:05:59.448Z"
+  },
   "evt-QzBQ4l7lWGF3HjT": {
     "name": "Java Workshops Week 6: Class Relationships",
     "host": "KCL Tech",
