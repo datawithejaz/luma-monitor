@@ -3649,6 +3649,12 @@
     "first_seen_at": "2026-10-07T12:00:56.239Z",
     "first_alerted_at": "2026-10-07T12:01:00.964Z"
   },
+  "evt-huXgTEusUTqdlkQ": {
+    "name": "Christmas Drinks",
+    "host": "Nation of Artisans",
+    "first_seen_at": "2026-12-04T23:11:12.692Z",
+    "first_alerted_at": "2026-12-04T23:11:15.359Z"
+  },
   "evt-HV5fJHd1kBiUPPB": {
     "name": "TechTalk Connect 2026: Get Hired, Promoted and Paid in the AI Era",
     "first_seen_at": "2026-08-13T21:59:32.360Z",
@@ -4625,6 +4631,12 @@
     "first_seen_at": "2026-11-12T16:42:54.289Z",
     "first_alerted_at": "2026-11-12T16:42:55.764Z"
   },
+  "evt-lF2nn37DbCwBvzK": {
+    "name": "Build Night With Lovable And Redbull, Hosted By YFL & Imperial Entrepreneurs",
+    "host": "Personal",
+    "first_seen_at": "2026-12-04T23:11:12.692Z",
+    "first_alerted_at": "2026-12-04T23:11:15.359Z"
+  },
   "evt-LFJ5FcaL2Z0I4Ps": {
     "name": "Claude Cowork Workshop: Automate Your Tasks at Work",
     "host": "Living Room Labs",
@@ -5581,6 +5593,12 @@
     "host": "Cubs Privé events",
     "first_seen_at": "2026-11-09T21:31:12.949Z",
     "first_alerted_at": "2026-11-09T21:31:18.431Z"
+  },
+  "evt-OUHDco5fFTAddpn": {
+    "name": "Defending Modern Systems in the Age of AI Agents",
+    "host": "Personal",
+    "first_seen_at": "2026-12-04T23:11:12.692Z",
+    "first_alerted_at": "2026-12-04T23:11:15.359Z"
   },
   "evt-OuWUrDKc9wmdb4x": {
     "name": "AlgoRhythms",
