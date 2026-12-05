@@ -2162,6 +2162,12 @@
     "first_seen_at": "2026-11-13T17:42:10.961Z",
     "first_alerted_at": "2026-11-13T17:42:12.913Z"
   },
+  "evt-cpalbaltsdrtYVj": {
+    "name": "Small Model, Big Result: A Hands-on Workshop with Nebius Token Factory",
+    "host": "Innovators Guild",
+    "first_seen_at": "2026-12-05T21:28:14.063Z",
+    "first_alerted_at": "2026-12-05T21:28:17.187Z"
+  },
   "evt-cpQyksdEbYvuJUm": {
     "name": "Hate AI slop? Build something better - A Creative Harness Hackathon by 36 Labs",
     "host": "Personal",
@@ -3934,6 +3940,12 @@
     "host": "ZIG Finance",
     "first_seen_at": "2026-10-29T19:45:14.551Z",
     "first_alerted_at": "2026-10-29T19:45:15.790Z"
+  },
+  "evt-iPrCLQOPiFMd4uf": {
+    "name": "The One Club + Google AI Creative Challenge",
+    "host": "Personal",
+    "first_seen_at": "2026-12-05T21:28:14.063Z",
+    "first_alerted_at": "2026-12-05T21:28:17.187Z"
   },
   "evt-IQBfv9kFGiFIgah": {
     "name": "Female Founders Christmas Party 2026 | Connect, Celebrate & Grow 🥂✨",
