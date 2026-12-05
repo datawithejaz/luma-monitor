@@ -1553,6 +1553,12 @@
     "first_seen_at": "2026-09-24T11:54:45.720Z",
     "first_alerted_at": "2026-09-24T11:54:46.665Z"
   },
+  "evt-aqpt54EXVdTAIBA": {
+    "name": "Media, Entertainment & Tech Networking London | Business Leaders & Founders",
+    "host": "Networx London - Connect & Grow",
+    "first_seen_at": "2026-12-05T13:31:13.966Z",
+    "first_alerted_at": "2026-12-05T13:31:15.203Z"
+  },
   "evt-ASFW4QplbDlOnQI": {
     "name": "Invention Institutions After AI",
     "first_seen_at": "2026-07-25T22:31:07.403Z",
@@ -6971,6 +6977,12 @@
     "first_seen_at": "2026-09-20T15:58:37.973Z",
     "first_alerted_at": "2026-09-20T15:58:39.838Z"
   },
+  "evt-tVXHcAaxbbXdFer": {
+    "name": "Marketing, E-commerce & AI Networking London",
+    "host": "Networx London - Connect & Grow",
+    "first_seen_at": "2026-12-05T13:31:13.966Z",
+    "first_alerted_at": "2026-12-05T13:31:15.203Z"
+  },
   "evt-Tw2BxzurNKoxkoU": {
     "name": "Stripe padel club",
     "host": "Stripe Startups",
@@ -7422,6 +7434,12 @@
     "name": "Ship & Chips: Open Tech/AI Demos",
     "first_seen_at": "2026-07-15T18:42:33.488Z",
     "first_alerted_at": "2026-07-15T18:42:36.179Z"
+  },
+  "evt-VOfqvJiANnAedEq": {
+    "name": "London Creative Networking Event – Designers, Founders & Startups",
+    "host": "Networx London - Connect & Grow",
+    "first_seen_at": "2026-12-05T13:31:13.966Z",
+    "first_alerted_at": "2026-12-05T13:31:15.203Z"
   },
   "evt-VOVYqblLJTT9JaP": {
     "name": "Optimistic Picnic at Hyde Park",
