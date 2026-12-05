@@ -8159,6 +8159,12 @@
     "first_seen_at": "2026-11-10T11:51:50.236Z",
     "first_alerted_at": "2026-11-10T11:51:56.416Z"
   },
+  "evt-ylxsEUl5JNXVGvn": {
+    "name": "The Agent Engineering (AgentEng) Conference London: Builders Edition",
+    "host": "Agent Engineering London",
+    "first_seen_at": "2026-12-05T04:20:21.109Z",
+    "first_alerted_at": "2026-12-05T04:20:22.028Z"
+  },
   "evt-ym7GcCyKdoHvPwf": {
     "name": "Grishin Robotics Accelerator: Pitch Practice (Founders Only)",
     "host": "Grishin Robotics VC",
