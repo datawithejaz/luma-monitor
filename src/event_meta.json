@@ -1013,6 +1013,12 @@
     "first_seen_at": "2026-09-18T17:13:46.194Z",
     "first_alerted_at": "2026-09-18T17:13:47.530Z"
   },
+  "evt-7gaYcnWohi0zcpT": {
+    "name": "Hardware Founders & Leaders Dinner",
+    "host": "Humbird - For Hardware Startups",
+    "first_seen_at": "2026-12-06T18:57:13.204Z",
+    "first_alerted_at": "2026-12-06T18:57:16.373Z"
+  },
   "evt-7gpck7tG3DMXaOR": {
     "name": "SoTA Scientific Parallelism Hackathon | With Callosum, Inherent, ARIA + Fractile",
     "host": "Personal",
@@ -4970,6 +4976,12 @@
     "first_seen_at": "2026-09-25T12:03:40.920Z",
     "first_alerted_at": "2026-09-25T12:03:42.550Z"
   },
+  "evt-MpefVgsjTjwPTVY": {
+    "name": "The Tech Spill @CORGI 3",
+    "host": "Personal",
+    "first_seen_at": "2026-12-06T18:57:13.204Z",
+    "first_alerted_at": "2026-12-06T18:57:16.373Z"
+  },
   "evt-mpFjl5NyyznC1tQ": {
     "name": "TRD: London Startups Operator RunClub & Social",
     "first_seen_at": "2026-09-03T14:40:35.705Z"
@@ -6538,6 +6550,12 @@
     "name": "Weekly football 7-aside by Granola!",
     "host": "Granola",
     "first_seen_at": "2026-09-15T15:05:45.764Z"
+  },
+  "evt-sIaXvlMf8zcEwAR": {
+    "name": "AI with Python, Week 5: How AI Goes Beyond Chat",
+    "host": "KCL Tech",
+    "first_seen_at": "2026-12-06T18:57:13.204Z",
+    "first_alerted_at": "2026-12-06T18:57:16.373Z"
   },
   "evt-SIDB65YWRiPF0ZH": {
     "name": "Claude x Softr: AI Build Day Hackathon",
