@@ -1385,6 +1385,12 @@
     "first_seen_at": "2026-09-28T21:49:55.876Z",
     "first_alerted_at": "2026-09-28T21:49:57.957Z"
   },
+  "evt-AAExK9K0dC91SP4": {
+    "name": "Social Software: Diff & Demo",
+    "host": "Adaptive Software",
+    "first_seen_at": "2026-12-07T00:57:00.590Z",
+    "first_alerted_at": "2026-12-07T00:57:01.572Z"
+  },
   "evt-aARz7whVUTvDzNS": {
     "name": "WORKSHOP: GB Battery Market Outlook",
     "host": "Modo Energy",
@@ -7534,6 +7540,12 @@
     "first_seen_at": "2026-09-25T17:05:40.637Z",
     "first_alerted_at": "2026-09-25T17:05:42.942Z"
   },
+  "evt-VVeGbQ27M0HOHL2": {
+    "name": "Research Breakdown: AI Research Preference Models at Meta",
+    "host": "Hackathon Labs",
+    "first_seen_at": "2026-12-07T00:57:00.590Z",
+    "first_alerted_at": "2026-12-07T00:57:01.572Z"
+  },
   "evt-vVhhLkUmKbOSPpm": {
     "name": "founder coworking + pizza night",
     "first_seen_at": "2026-09-01T16:34:38.391Z",
@@ -7977,6 +7989,12 @@
     "name": "TRD: London Startups Operator RunClub & Social",
     "host": "The Run Down: Operators Runclub",
     "first_seen_at": "2026-10-24T19:50:16.779Z"
+  },
+  "evt-xmDsrfmyCxP0LwW": {
+    "name": "Gift-Making Afternoon",
+    "host": "Adaptive Software",
+    "first_seen_at": "2026-12-07T00:57:00.590Z",
+    "first_alerted_at": "2026-12-07T00:57:01.572Z"
   },
   "evt-XmzWvTragEmeR2R": {
     "name": "After Connect: Fintech Founders' Drinks",
