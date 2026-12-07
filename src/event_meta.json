@@ -1204,6 +1204,12 @@
     "first_seen_at": "2026-07-29T16:52:29.228Z",
     "first_alerted_at": "2026-07-29T16:52:30.693Z"
   },
+  "evt-8WDRoHQBIbwDmPX": {
+    "name": "kagent 1.0 on Agent Substrate with agentgateway: Why a Pod Isn’t the Right Unit for an Agent",
+    "host": "AAIF Community London",
+    "first_seen_at": "2026-12-07T23:05:48.459Z",
+    "first_alerted_at": "2026-12-07T23:05:50.775Z"
+  },
   "evt-8wjEp6QIFVBGeRt": {
     "name": "TRD: London Startups Operator RunClub & Social",
     "host": "The Run Down: Operators Runclub",
@@ -2740,6 +2746,11 @@
     "first_seen_at": "2026-09-24T11:54:45.720Z",
     "first_alerted_at": "2026-09-24T11:54:46.665Z"
   },
+  "evt-eWA0EraAhYnUhAD": {
+    "name": "Marker Writers Meetup",
+    "host": "Marker",
+    "first_seen_at": "2026-12-07T23:05:48.459Z"
+  },
   "evt-EXhZJhGO0Cp93f0": {
     "name": "#5 Open London Quantum Computing: Quantum Policy & Optimal Control with Assoc. Prof. Jess Wade and Prof. Florian Mintert",
     "host": "KCL Quantum Mechanics Society",
@@ -2879,6 +2890,12 @@
     "host": "PropTech Connect Europe 2026",
     "first_seen_at": "2026-09-04T21:54:13.212Z",
     "first_alerted_at": "2026-09-04T21:54:14.661Z"
+  },
+  "evt-fE119wgDKAsPHQE": {
+    "name": "Build a Game w/JavaFX #4: Your World, Your Rules",
+    "host": "KCL Tech",
+    "first_seen_at": "2026-12-07T23:05:48.459Z",
+    "first_alerted_at": "2026-12-07T23:05:50.775Z"
   },
   "evt-FEhHk1UV7SRaw8F": {
     "name": "Novabook x Onstage x Sifted | The Pre Pitch Party",
@@ -3471,6 +3488,12 @@
     "first_seen_at": "2026-08-11T20:21:52.901Z",
     "first_alerted_at": "2026-08-11T20:21:54.490Z"
   },
+  "evt-H6ncjw3fvlRDK6E": {
+    "name": "📚 Coworking Day at the British Library",
+    "host": "London Coworking Friends",
+    "first_seen_at": "2026-12-07T23:05:48.459Z",
+    "first_alerted_at": "2026-12-07T23:05:50.775Z"
+  },
   "evt-h78fVdCKW3jxbor": {
     "name": "Driving Asset Value through Building Infrastructure, How to Meet Current Occupier and Investor Expectations - Roundtable",
     "host": "PropTech Connect Europe 2026",
@@ -3853,6 +3876,11 @@
     "name": "Corgi x London AI: Paint By Tokens",
     "first_seen_at": "2026-08-04T12:04:14.153Z",
     "first_alerted_at": "2026-08-04T12:04:15.537Z"
+  },
+  "evt-iF1vQsnEO1p5Di3": {
+    "name": "Marker Writers Meetup",
+    "host": "Marker",
+    "first_seen_at": "2026-12-07T23:05:48.459Z"
   },
   "evt-IFd623iLTBiHD0C": {
     "name": "Female Founder Breakfast [FFR]",
@@ -4280,6 +4308,11 @@
     "host": "Notion London: Campus Leaders",
     "first_seen_at": "2026-11-14T20:37:17.761Z",
     "first_alerted_at": "2026-11-14T20:37:20.524Z"
+  },
+  "evt-jzVKR1q3iy3r0ZN": {
+    "name": "LVC March Monday Lunch",
+    "host": "London Venture Club",
+    "first_seen_at": "2026-12-07T23:05:48.459Z"
   },
   "evt-k1FNCEJHMmt6jfu": {
     "name": "Superagents Build Night with Base44",
@@ -5324,6 +5357,12 @@
     "first_seen_at": "2026-10-22T12:56:21.348Z",
     "first_alerted_at": "2026-10-22T12:56:25.369Z"
   },
+  "evt-NwBvXzS7gj5bkBE": {
+    "name": "LVC February Monday Lunch",
+    "host": "London Venture Club",
+    "first_seen_at": "2026-12-07T23:05:48.459Z",
+    "first_alerted_at": "2026-12-07T23:05:50.775Z"
+  },
   "evt-NXPsslJ3sGgR9yz": {
     "name": "Property, Landlords & Business Owners - Business Networking Event in London",
     "host": "Networx London - Connect & Grow",
@@ -6298,6 +6337,12 @@
     "first_seen_at": "2026-11-26T23:01:03.230Z",
     "first_alerted_at": "2026-11-26T23:01:04.579Z"
   },
+  "evt-rKh1BP5zyHFiait": {
+    "name": "New Year's Yacht Party · OneSoul IRL",
+    "host": "1soul.ai",
+    "first_seen_at": "2026-12-07T23:05:48.459Z",
+    "first_alerted_at": "2026-12-07T23:05:50.775Z"
+  },
   "evt-RKmv8wiZtnyoYRf": {
     "name": "Founder Nation: Breakie @ The Savoy",
     "host": "Founder Nation",
@@ -6405,6 +6450,12 @@
     "host": "Encode Club",
     "first_seen_at": "2026-10-20T01:49:48.958Z",
     "first_alerted_at": "2026-10-20T01:49:50.856Z"
+  },
+  "evt-RvFnG9mVaD3406I": {
+    "name": "Marker Writers Meetup",
+    "host": "Marker",
+    "first_seen_at": "2026-12-07T23:05:48.459Z",
+    "first_alerted_at": "2026-12-07T23:05:50.775Z"
   },
   "evt-rVStRVzrkq433AN": {
     "name": "Beyond Harvey & Legora: How to Win with AI",
@@ -6658,6 +6709,11 @@
     "host": "QuillAudits Events",
     "first_seen_at": "2026-11-11T18:30:10.131Z",
     "first_alerted_at": "2026-11-11T18:30:11.605Z"
+  },
+  "evt-sS9eloKEjgN0FUf": {
+    "name": "Marker Writers Meetup",
+    "host": "Marker",
+    "first_seen_at": "2026-12-07T23:05:48.459Z"
   },
   "evt-STPAw8AWtq0inqc": {
     "name": "Could AI Characters Have Minds? – Winnie Street (Google)",
@@ -8413,6 +8469,11 @@
     "host": "Dust",
     "first_seen_at": "2026-09-15T18:56:18.694Z",
     "first_alerted_at": "2026-09-15T18:56:20.345Z"
+  },
+  "evt-zcjC9jk4l17Izdh": {
+    "name": "Marker Writers Meetup",
+    "host": "Marker",
+    "first_seen_at": "2026-12-07T23:05:48.459Z"
   },
   "evt-zcJqllfEB5tMN8M": {
     "name": "AI Salon: Decision-Making in the age of AI [London]",
