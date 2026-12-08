@@ -5073,6 +5073,12 @@
     "first_seen_at": "2026-10-23T20:37:07.594Z",
     "first_alerted_at": "2026-10-23T20:37:09.168Z"
   },
+  "evt-MOFNeuOoB7u0JeJ": {
+    "name": "Kestra London Build Night",
+    "host": "Encode Club",
+    "first_seen_at": "2026-12-08T20:21:39.503Z",
+    "first_alerted_at": "2026-12-08T20:21:40.994Z"
+  },
   "evt-moiNt78PYnCKane": {
     "name": "Notion Startup Meetup London",
     "host": "HYPE: IRL tech events",
@@ -5889,6 +5895,12 @@
     "first_seen_at": "2026-09-26T01:47:10.934Z",
     "first_alerted_at": "2026-09-26T01:47:12.651Z"
   },
+  "evt-pDyuT0ZBM54hfcJ": {
+    "name": "Pre-Christmas Hackathon",
+    "host": "UK AI Agents Lab",
+    "first_seen_at": "2026-12-08T20:21:39.503Z",
+    "first_alerted_at": "2026-12-08T20:21:40.994Z"
+  },
   "evt-peFsGDko2eQrxE2": {
     "name": "London Finance, Investment & Fintech Networking | Founders & Professionals",
     "host": "Networx London - Connect & Grow",
@@ -6657,6 +6669,12 @@
     "host": "Entrepreneurs Wellbeing Club (EWC)",
     "first_seen_at": "2026-10-23T20:37:07.594Z",
     "first_alerted_at": "2026-10-23T20:37:09.168Z"
+  },
+  "evt-Seb4CLnmWXHS43j": {
+    "name": "Debt or Equity? Funding Growth with Creative UK and un:hurd",
+    "host": "MTUK Calendar",
+    "first_seen_at": "2026-12-08T20:21:39.503Z",
+    "first_alerted_at": "2026-12-08T20:21:40.994Z"
   },
   "evt-SEFrZ11MFZg1GAY": {
     "name": "Build a Game w/JavaFX #2: Bring It to Life",
@@ -7852,6 +7870,12 @@
     "name": "AI Showcase: Public Sector Edition",
     "first_seen_at": "2026-08-19T10:46:03.392Z",
     "first_alerted_at": "2026-08-19T10:46:05.299Z"
+  },
+  "evt-wKoBsC3UF2NdEdD": {
+    "name": "Axions: when dark matter waves with Dr David Marsh",
+    "host": "KCL Quantum Mechanics Society",
+    "first_seen_at": "2026-12-08T20:21:39.503Z",
+    "first_alerted_at": "2026-12-08T20:21:40.994Z"
   },
   "evt-WmbCe3qj0tV4n36": {
     "name": "Cultural Strategy - Industry Community Evening",
