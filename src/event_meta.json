@@ -4127,6 +4127,12 @@
     "first_seen_at": "2026-09-21T06:14:30.460Z",
     "first_alerted_at": "2026-09-21T06:14:32.807Z"
   },
+  "evt-j4WBW5HoHCg2NtJ": {
+    "name": "LIaiSE Christmas Party",
+    "host": "London Interface for AI Safety",
+    "first_seen_at": "2026-12-09T18:38:57.821Z",
+    "first_alerted_at": "2026-12-09T18:38:58.710Z"
+  },
   "evt-J4WGdCLpWV4a41q": {
     "name": "Build for Breakpoint: Name Your Channel with Edge Ventures",
     "host": "Superteam",
