@@ -1565,6 +1565,11 @@
     "first_seen_at": "2026-11-22T02:23:43.315Z",
     "first_alerted_at": "2026-11-22T02:23:46.038Z"
   },
+  "evt-AKZGwtVWmErGzWP": {
+    "name": "📚 Coworking Day at the British Library",
+    "host": "London Coworking Friends",
+    "first_seen_at": "2026-12-09T04:55:37.178Z"
+  },
   "evt-al7LhTLnv75nMOF": {
     "name": "LVC January Lunch",
     "host": "London Venture Club",
@@ -3644,6 +3649,12 @@
     "name": "AgentCon London",
     "first_seen_at": "2026-08-22T21:15:35.755Z",
     "first_alerted_at": "2026-08-22T21:15:37.752Z"
+  },
+  "evt-hnHxvbm0baB2M9V": {
+    "name": "AI Reseach Night: Inference for long-running agents",
+    "host": "PostHog",
+    "first_seen_at": "2026-12-09T04:55:37.178Z",
+    "first_alerted_at": "2026-12-09T04:55:38.332Z"
   },
   "evt-HNj3iZZzFAIeIUX": {
     "name": "Tech for Good Lightning Talks",
