@@ -2141,6 +2141,12 @@
     "first_seen_at": "2026-11-09T21:31:12.949Z",
     "first_alerted_at": "2026-11-09T21:31:18.431Z"
   },
+  "evt-cjPe9W6h9cBbLBi": {
+    "name": "Fired on Friday, Back by Tuesday: A Private Screening of Artificial",
+    "host": "Gradient Descending",
+    "first_seen_at": "2026-12-10T07:56:32.248Z",
+    "first_alerted_at": "2026-12-10T07:56:33.334Z"
+  },
   "evt-CK7YIFF2taELYDX": {
     "name": "PaperJam Game Jam: 1 in 8 Billion",
     "host": "Newspeak House",
