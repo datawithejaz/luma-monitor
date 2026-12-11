@@ -1,7 +1,7 @@
 {
-  "cursor": 60500,
-  "pass": 1,
-  "checked_at": "2026-12-11T00:59:05.953Z",
-  "london_calendars_found": 176,
-  "total_slugs": 60635
+  "cursor": 250,
+  "pass": 2,
+  "checked_at": "2026-12-11T16:11:14.484Z",
+  "london_calendars_found": 177,
+  "total_slugs": 59318
 }
