@@ -2535,6 +2535,12 @@
     "first_seen_at": "2026-09-09T13:56:50.691Z",
     "first_alerted_at": "2026-09-09T13:56:52.378Z"
   },
+  "evt-Dni3Ct49ZtxA9Tg": {
+    "name": "Founders & Frost - eureqa! x Art Pulse",
+    "host": "Personal",
+    "first_seen_at": "2026-12-11T00:59:51.083Z",
+    "first_alerted_at": "2026-12-11T00:59:52.110Z"
+  },
   "evt-DOWoXAavTDlMGTI": {
     "name": "Christmas Cocktails: Design and Brand Leaders",
     "host": "Rare&Chosen",
@@ -3639,6 +3645,12 @@
     "name": "Lychee's Startup Games Night",
     "first_seen_at": "2026-08-21T11:35:18.746Z",
     "first_alerted_at": "2026-08-21T11:35:20.519Z"
+  },
+  "evt-HjJHEaskue0nj5k": {
+    "name": "ApprenticeHack Winter Build Night",
+    "host": "Personal",
+    "first_seen_at": "2026-12-11T00:59:51.083Z",
+    "first_alerted_at": "2026-12-11T00:59:52.110Z"
   },
   "evt-hKaCQnZRBZ7hOq1": {
     "name": "Pitch your project: Ship & Chips",
@@ -4763,6 +4775,11 @@
     "name": "Co-Working Fridays : London Chapter",
     "host": "Superteam",
     "first_seen_at": "2026-09-06T18:35:15.817Z"
+  },
+  "evt-LAs64Y4AIb4eCq7": {
+    "name": "January Demo Night",
+    "host": "CityVentures",
+    "first_seen_at": "2026-12-11T00:59:51.083Z"
   },
   "evt-LDSErNQQ6jx89G5": {
     "name": "Founder x VC Summit | VIP Dinner | Breakpoint Week 🇬🇧",
@@ -6710,6 +6727,12 @@
     "host": "The AI Floor",
     "first_seen_at": "2026-09-29T14:00:20.022Z"
   },
+  "evt-SF4eh3yTcGRWRNh": {
+    "name": "AI-era Design & Marketing: Embacy Meetup in London",
+    "host": "Personal",
+    "first_seen_at": "2026-12-11T00:59:51.083Z",
+    "first_alerted_at": "2026-12-11T00:59:52.110Z"
+  },
   "evt-SF7dB04APknoRfn": {
     "name": "Daytona AI Builders - London, November 2026",
     "host": "Personal",
@@ -8631,6 +8654,12 @@
     "name": "London Tech Run Club",
     "host": "Antidote",
     "first_seen_at": "2026-11-06T11:29:56.944Z"
+  },
+  "evt-ZcQOycxpQBCBDrf": {
+    "name": "AI Safety Walk #1: Regent's Park to Primrose Hill",
+    "host": "Personal",
+    "first_seen_at": "2026-12-11T00:59:51.083Z",
+    "first_alerted_at": "2026-12-11T00:59:52.110Z"
   },
   "evt-zDs4mdQLLhDReFR": {
     "name": "London Systems Club",
