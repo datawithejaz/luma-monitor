@@ -425,6 +425,12 @@
     "first_seen_at": "2026-10-01T15:46:34.341Z",
     "first_alerted_at": "2026-10-01T15:46:35.352Z"
   },
+  "evt-319lXaASPAARvl4": {
+    "name": "January Meetup",
+    "host": "Personal",
+    "first_seen_at": "2026-12-12T08:13:33.220Z",
+    "first_alerted_at": "2026-12-12T08:13:34.930Z"
+  },
   "evt-36FuabtuWQrBIwP": {
     "name": "TRD: London Startups Operator RunClub & Social",
     "host": "The Run Down: Operators Runclub",
@@ -1264,6 +1270,12 @@
     "host": "Networx London - Connect & Grow",
     "first_seen_at": "2026-10-20T12:17:03.284Z",
     "first_alerted_at": "2026-10-20T12:17:06.594Z"
+  },
+  "evt-92FUWvIKlJhNsCA": {
+    "name": "Humans Behind The Models with OpenAI",
+    "host": "ELI - Enterprise Layer Intelligence",
+    "first_seen_at": "2026-12-12T08:13:33.220Z",
+    "first_alerted_at": "2026-12-12T08:13:34.930Z"
   },
   "evt-93BA9oIKRdCOBoG": {
     "name": "eve eves | LDN",
@@ -3747,6 +3759,11 @@
     "first_seen_at": "2026-09-02T23:10:06.267Z",
     "first_alerted_at": "2026-09-02T23:53:49.027Z"
   },
+  "evt-Hr6EK7UG7yLYCO6": {
+    "name": "📚 Coworking Day at the British Library",
+    "host": "London Coworking Friends",
+    "first_seen_at": "2026-12-12T08:13:33.220Z"
+  },
   "evt-HRCNCepYOktHzug": {
     "name": "Lychee's Startup Games Night",
     "first_seen_at": "2026-08-21T11:35:18.746Z",
@@ -3779,6 +3796,12 @@
     "host": "Softr",
     "first_seen_at": "2026-10-27T20:47:53.706Z",
     "first_alerted_at": "2026-10-27T20:47:55.012Z"
+  },
+  "evt-HTt6W1juNl3gs0z": {
+    "name": "CTO Coffee & Coworking Club ☕",
+    "host": "ELI - Enterprise Layer Intelligence",
+    "first_seen_at": "2026-12-12T08:13:33.220Z",
+    "first_alerted_at": "2026-12-12T08:13:34.930Z"
   },
   "evt-hUTYv1SdNsdpWLS": {
     "name": "Halkin for Startups - Roof Terrace Party",
@@ -7969,6 +7992,11 @@
     "host": "KCL Quantum Mechanics Society",
     "first_seen_at": "2026-12-08T20:21:39.503Z",
     "first_alerted_at": "2026-12-08T20:21:40.994Z"
+  },
+  "evt-WLY636bsCtUHFQT": {
+    "name": "📚 Coworking Day at the British Library",
+    "host": "London Coworking Friends",
+    "first_seen_at": "2026-12-12T08:13:33.220Z"
   },
   "evt-WmbCe3qj0tV4n36": {
     "name": "Cultural Strategy - Industry Community Evening",
