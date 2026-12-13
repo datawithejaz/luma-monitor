@@ -1035,6 +1035,12 @@
     "first_seen_at": "2026-12-06T18:57:13.204Z",
     "first_alerted_at": "2026-12-06T18:57:16.373Z"
   },
+  "evt-7gmkqpmy3YEhwDV": {
+    "name": "The Startup Stroll",
+    "host": "The Startup Stroll",
+    "first_seen_at": "2026-12-13T00:09:53.218Z",
+    "first_alerted_at": "2026-12-13T00:09:54.821Z"
+  },
   "evt-7gpck7tG3DMXaOR": {
     "name": "SoTA Scientific Parallelism Hackathon | With Callosum, Inherent, ARIA + Fractile",
     "host": "Personal",
@@ -1051,6 +1057,12 @@
     "name": "Corworking with Zapier and Corgi ⚡️🥐",
     "first_seen_at": "2026-09-02T23:16:07.469Z",
     "first_alerted_at": "2026-09-02T23:53:49.027Z"
+  },
+  "evt-7hYHwu6Oe0hETjb": {
+    "name": "2027 Vision Board Party ✨",
+    "host": "Go Girl Community",
+    "first_seen_at": "2026-12-13T00:09:53.218Z",
+    "first_alerted_at": "2026-12-13T00:09:54.821Z"
   },
   "evt-7iIJgmckKWYczPb": {
     "name": "Encode London Hackathon and Conference",
@@ -1184,6 +1196,12 @@
     "host": "Encode Club",
     "first_seen_at": "2026-11-09T21:31:12.949Z",
     "first_alerted_at": "2026-11-09T21:31:16.942Z"
+  },
+  "evt-8hsrXPJhiwvRV9o": {
+    "name": "Founders Meetup - London",
+    "host": "16VC",
+    "first_seen_at": "2026-12-13T00:09:53.218Z",
+    "first_alerted_at": "2026-12-13T00:09:54.821Z"
   },
   "evt-8IZZEa466kcNk9Q": {
     "name": "Claude x Softr Build Sprint in London: Build Your Ops App in 60 Minutes",
@@ -5877,6 +5895,12 @@
     "host": "IDEALondon",
     "first_seen_at": "2026-12-03T10:51:02.383Z",
     "first_alerted_at": "2026-12-03T10:51:04.819Z"
+  },
+  "evt-oybP1C6aqotqhZp": {
+    "name": "💻Offline Women Coworking Day",
+    "host": "Offline Women",
+    "first_seen_at": "2026-12-13T00:09:53.218Z",
+    "first_alerted_at": "2026-12-13T00:09:54.821Z"
   },
   "evt-Oye0S4kSwbdFZkx": {
     "name": "London Startup Operator RunClub & Social",
