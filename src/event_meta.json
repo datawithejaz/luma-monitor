@@ -471,6 +471,12 @@
     "first_seen_at": "2026-09-09T13:56:50.691Z",
     "first_alerted_at": "2026-09-09T13:56:52.378Z"
   },
+  "evt-3H21iroqD7bqEFw": {
+    "name": "How Marketers Use AI #3: Open Demo",
+    "host": "The Marketing Turn",
+    "first_seen_at": "2026-12-14T21:25:53.215Z",
+    "first_alerted_at": "2026-12-14T21:25:54.537Z"
+  },
   "evt-3HSPW9vnhBL7QWO": {
     "name": "Building Abundance: How Britain can flourish in the age of AI",
     "host": "Stripe Press / Works in Progress ",
@@ -4891,6 +4897,12 @@
     "first_seen_at": "2026-09-02T23:10:06.267Z",
     "first_alerted_at": "2026-09-02T23:53:49.027Z"
   },
+  "evt-LLgcACzT6yf4rZe": {
+    "name": "Founder's Breakfast Club: AI-Native Pricing with Stripe",
+    "host": "Gradient Descending",
+    "first_seen_at": "2026-12-14T21:25:53.215Z",
+    "first_alerted_at": "2026-12-14T21:25:54.537Z"
+  },
   "evt-LmrFjSfiAztAZje": {
     "name": "Content Engineering 101",
     "host": "Voholabs",
@@ -4925,6 +4937,12 @@
     "host": "Personal",
     "first_seen_at": "2026-10-29T19:45:14.551Z",
     "first_alerted_at": "2026-10-29T19:45:15.790Z"
+  },
+  "evt-lO46VjMVuJJPRZt": {
+    "name": "React Native London Meetup - January 2027",
+    "host": "React Native London",
+    "first_seen_at": "2026-12-14T21:25:53.215Z",
+    "first_alerted_at": "2026-12-14T21:25:54.537Z"
   },
   "evt-lQrg0LyTxv10mrn": {
     "name": "JAIKU Storytelling Summit 2026: Can stories save us?",
