@@ -395,6 +395,12 @@
     "first_seen_at": "2026-08-22T21:15:35.755Z",
     "first_alerted_at": "2026-08-22T21:15:37.752Z"
   },
+  "evt-2teMEhFPX8osmSB": {
+    "name": "dev_day London: Agentic AI",
+    "host": "Personal",
+    "first_seen_at": "2026-12-16T07:29:05.169Z",
+    "first_alerted_at": "2026-12-16T07:29:08.054Z"
+  },
   "evt-2tZIYA3LGKOAT4W": {
     "name": "Meet Manus 2.0: Roadshow | London",
     "host": "Personal",
@@ -1086,6 +1092,12 @@
     "first_seen_at": "2026-08-25T17:40:37.508Z",
     "first_alerted_at": "2026-08-25T17:40:39.746Z"
   },
+  "evt-7LOf5TYxGoMQ6AD": {
+    "name": "AI Builders and Databases London",
+    "host": "ClickHouse Events",
+    "first_seen_at": "2026-12-16T07:29:05.169Z",
+    "first_alerted_at": "2026-12-16T07:29:08.054Z"
+  },
   "evt-7mSeClEZO37vZEj": {
     "name": "LAST RESORT 001",
     "host": "Artsect",
@@ -1202,6 +1214,12 @@
     "host": "Encode Club",
     "first_seen_at": "2026-11-09T21:31:12.949Z",
     "first_alerted_at": "2026-11-09T21:31:16.942Z"
+  },
+  "evt-8hb0E8OLI5rKkQS": {
+    "name": "Interactive Cinema Hackathon: The Hack Weekend",
+    "host": "Big Screen Hack Global Calendar",
+    "first_seen_at": "2026-12-16T07:29:05.169Z",
+    "first_alerted_at": "2026-12-16T07:29:08.054Z"
   },
   "evt-8hsrXPJhiwvRV9o": {
     "name": "Founders Meetup - London",
@@ -1436,6 +1454,12 @@
     "host": "Solana Foundation",
     "first_seen_at": "2026-10-19T23:10:52.594Z",
     "first_alerted_at": "2026-10-19T23:10:53.713Z"
+  },
+  "evt-a5oFAYGiCuQ9vtd": {
+    "name": "Interactive Cinema Hackathon: Kickoff",
+    "host": "Big Screen Hack Global Calendar",
+    "first_seen_at": "2026-12-16T07:29:05.169Z",
+    "first_alerted_at": "2026-12-16T07:29:08.054Z"
   },
   "evt-a8Bo5simZ7YFAvH": {
     "name": "London Effective Giving Community: Monthly Social",
@@ -4791,6 +4815,12 @@
     "first_seen_at": "2026-07-05T20:01:15.022Z",
     "first_alerted_at": "2026-07-05T20:01:16.788Z"
   },
+  "evt-l578uEeRcBzZx1g": {
+    "name": "Female Founder Breakfast [FFR]",
+    "host": "Female Founders Rise Events",
+    "first_seen_at": "2026-12-16T07:29:05.169Z",
+    "first_alerted_at": "2026-12-16T07:29:08.054Z"
+  },
   "evt-l6mpxm1LykGU7B6": {
     "name": "Will The Public See AI As Conscious? – Ali Ladak",
     "host": "Sentio",
@@ -6652,6 +6682,12 @@
     "first_seen_at": "2026-07-31T20:09:42.522Z",
     "first_alerted_at": "2026-07-31T20:09:44.056Z"
   },
+  "evt-RRnDG9rD05pUPqs": {
+    "name": "London | Claude After Hours: Cybersecurity Edition",
+    "host": "Claude Community Events",
+    "first_seen_at": "2026-12-16T07:29:05.169Z",
+    "first_alerted_at": "2026-12-16T07:29:08.054Z"
+  },
   "evt-RSFHjz9AXrxJKps": {
     "name": "Buildathon London by MongoDB & HYPE",
     "host": "HYPE: IRL tech events",
@@ -8209,6 +8245,12 @@
     "host": "BehSci Meets AI",
     "first_seen_at": "2026-09-21T12:53:11.915Z",
     "first_alerted_at": "2026-09-21T12:53:14.605Z"
+  },
+  "evt-x6mVzDVwwpc2DOj": {
+    "name": "Interactive Cinema Hackathon: Finalists’ Dinner",
+    "host": "Big Screen Hack Global Calendar",
+    "first_seen_at": "2026-12-16T07:29:05.169Z",
+    "first_alerted_at": "2026-12-16T07:29:08.054Z"
   },
   "evt-x6rjWYtIZULtTOr": {
     "name": "The Distribution Edge: What Actually Works",
