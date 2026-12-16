@@ -678,8 +678,8 @@
     },
     {
       "api_id": "cal-Gs1GHAFSsQG4qhQ",
-      "slug": "PropTechConnectEU26",
-      "name": "PropTech Connect Europe 2026",
+      "slug": "PropTechConnect",
+      "name": "PropTech Connect",
       "reason": "User subscription"
     },
     {
@@ -806,6 +806,12 @@
       "api_id": "cal-XbpmR42wDZE9lri",
       "slug": "techtalkuk",
       "name": "TechTalk",
+      "reason": "User subscription"
+    },
+    {
+      "api_id": "cal-daclmhDgynRuKSD",
+      "slug": "tenexlabs",
+      "name": "Tenex",
       "reason": "User subscription"
     },
     {

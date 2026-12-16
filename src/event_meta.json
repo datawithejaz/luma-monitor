@@ -295,6 +295,12 @@
     "first_seen_at": "2026-09-13T17:29:29.828Z",
     "first_alerted_at": "2026-09-13T17:29:30.896Z"
   },
+  "evt-27fauCaJPWWvA3e": {
+    "name": "Build it. Trace it. Ship it. — London AI Demo Night with Langfuse",
+    "host": "ClickHouse Events",
+    "first_seen_at": "2026-12-16T18:14:30.369Z",
+    "first_alerted_at": "2026-12-16T18:14:31.485Z"
+  },
   "evt-296vMaEwHi6Ghxg": {
     "name": "Tech Summit 2026",
     "host": "KCL Tech",
@@ -3277,6 +3283,11 @@
     "first_seen_at": "2026-10-16T18:29:29.560Z",
     "first_alerted_at": "2026-10-16T18:29:31.116Z"
   },
+  "evt-FX5jcxPlxqlmCsf": {
+    "name": "🇬🇧 London Product Leaders Dinner | Product People",
+    "host": "Product People",
+    "first_seen_at": "2026-12-16T18:14:30.369Z"
+  },
   "evt-Fy39vMg7PQ6ecpH": {
     "name": "Building in Britain: AI in Defence",
     "host": "London AI Hub",
@@ -3397,6 +3408,11 @@
     "host": "Networx London - Connect & Grow",
     "first_seen_at": "2026-11-28T21:12:52.977Z"
   },
+  "evt-GExjo1kMp4oy0w7": {
+    "name": "🇬🇧 London Product Leaders Dinner | Product People",
+    "host": "Product People",
+    "first_seen_at": "2026-12-16T18:14:30.369Z"
+  },
   "evt-gfW6CghIh0BC5Pt": {
     "name": "Designing the Modern Real Estate Tech Stack: Unifying Building Operations to Drive Portfolio Performance - Roundtable",
     "host": "PropTech Connect Europe 2026",
@@ -3437,6 +3453,12 @@
     "host": "ASTERA Welldoing Wellbeing",
     "first_seen_at": "2026-10-22T17:50:33.417Z",
     "first_alerted_at": "2026-10-22T17:50:37.468Z"
+  },
+  "evt-gjyDPFbfNNPsWdy": {
+    "name": "🇬🇧 London Product Leaders Breakfast | Product People",
+    "host": "Product People",
+    "first_seen_at": "2026-12-16T18:14:30.369Z",
+    "first_alerted_at": "2026-12-16T18:14:31.485Z"
   },
   "evt-GK5a4rVJrltXpN5": {
     "name": "From Corporate to Startup: Building Quiddy",
@@ -4356,6 +4378,11 @@
     "first_seen_at": "2026-11-24T20:44:21.179Z",
     "first_alerted_at": "2026-11-24T20:44:22.418Z"
   },
+  "evt-JpAaNhWTLgwIMhY": {
+    "name": "🇬🇧 London Product Leaders Dinner | Product People",
+    "host": "Product People",
+    "first_seen_at": "2026-12-16T18:14:30.369Z"
+  },
   "evt-jQGx9vYnoPCoW1m": {
     "name": "Π – The Robotics Hack",
     "host": "AI Engine",
@@ -4428,6 +4455,12 @@
     "host": "SHIPYARD",
     "first_seen_at": "2026-10-29T14:22:00.636Z",
     "first_alerted_at": "2026-10-29T14:22:05.846Z"
+  },
+  "evt-jVaVhOwKLKP6Tl3": {
+    "name": "🇬🇧 London Product Leaders Dinner | Product People",
+    "host": "Product People",
+    "first_seen_at": "2026-12-16T18:14:30.369Z",
+    "first_alerted_at": "2026-12-16T18:14:31.485Z"
   },
   "evt-jw6WiutE9UqjLva": {
     "name": "Beyond Excel & Copilot: How Accountants Win with AI",
@@ -4870,6 +4903,12 @@
     "name": "Co-Working Fridays : London Chapter",
     "host": "Superteam",
     "first_seen_at": "2026-09-06T18:35:15.817Z"
+  },
+  "evt-l9Z82F8A5Kd0mQF": {
+    "name": "2027 Startup Outlook: Bae HQ x HSBC Innovation Banking x CMS equIP",
+    "host": "Bae HQ",
+    "first_seen_at": "2026-12-16T18:14:30.369Z",
+    "first_alerted_at": "2026-12-16T18:14:31.485Z"
   },
   "evt-LAs64Y4AIb4eCq7": {
     "name": "January Demo Night",
@@ -7977,6 +8016,11 @@
     "host": "JetBrains UK",
     "first_seen_at": "2026-10-06T15:27:41.847Z",
     "first_alerted_at": "2026-10-06T15:27:43.001Z"
+  },
+  "evt-W05B6KRp3S4hEAp": {
+    "name": "🇬🇧 London Product Leaders Breakfast | Product People",
+    "host": "Product People",
+    "first_seen_at": "2026-12-16T18:14:30.369Z"
   },
   "evt-w2iKmnKfC5WFa7v": {
     "name": "Add Intelligence to your Colour London",
