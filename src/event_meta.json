@@ -1385,6 +1385,12 @@
     "first_seen_at": "2026-07-15T18:42:33.488Z",
     "first_alerted_at": "2026-07-15T18:42:36.179Z"
   },
+  "evt-9EkB9YGVFdiTCDP": {
+    "name": "Christmas Canvassing for the 2027 March Against AI Extinction",
+    "host": "PauseAI UK",
+    "first_seen_at": "2026-12-17T21:32:33.408Z",
+    "first_alerted_at": "2026-12-17T21:32:34.832Z"
+  },
   "evt-9Nk75MW20mSAaz0": {
     "name": "Daytona AI Builders - London, July 2026",
     "first_seen_at": "2026-07-15T18:42:33.488Z",
@@ -3590,6 +3596,12 @@
     "first_seen_at": "2026-07-28T17:04:40.078Z",
     "first_alerted_at": "2026-07-28T17:04:41.689Z"
   },
+  "evt-GRpL8IIcLcfJdI2": {
+    "name": "Audacity Lab: Improv Workshop For Women Founders",
+    "host": "FoundHers",
+    "first_seen_at": "2026-12-17T21:32:33.408Z",
+    "first_alerted_at": "2026-12-17T21:32:34.832Z"
+  },
   "evt-GrtC9TUcGYFirbV": {
     "name": "Not Your Keys, Not Your Cheese: Wallet and Security for Solana 🍕",
     "host": "Blockaid Events",
@@ -5377,6 +5389,12 @@
     "host": "Demo Inn London",
     "first_seen_at": "2026-11-09T21:31:12.949Z",
     "first_alerted_at": "2026-11-09T21:31:18.431Z"
+  },
+  "evt-MvXpwBknVREm5Ny": {
+    "name": "Make Your Mark: An Introspective 3D Design Workshop ✨",
+    "host": "FoundHers",
+    "first_seen_at": "2026-12-17T21:32:33.408Z",
+    "first_alerted_at": "2026-12-17T21:32:34.832Z"
   },
   "evt-MxcXOzGaZgbUoWi": {
     "name": "EF x Omnea - Lessons for Future Founders",
