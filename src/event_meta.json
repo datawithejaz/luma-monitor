@@ -3666,6 +3666,12 @@
     "first_seen_at": "2026-12-08T08:09:36.209Z",
     "first_alerted_at": "2026-12-08T08:09:39.294Z"
   },
+  "evt-Gx2VEM8FCzfaCzS": {
+    "name": "AI London 2027: Hackathon + Conference",
+    "host": "Encode Club",
+    "first_seen_at": "2026-12-18T18:03:10.896Z",
+    "first_alerted_at": "2026-12-18T18:03:13.524Z"
+  },
   "evt-Gy3SRjlxt3Ea5m4": {
     "name": "Exploring Opportunities in... Space Innovation",
     "host": "London Venture Club",
@@ -4469,6 +4475,12 @@
     "name": "AI for Biotech Roundtables",
     "host": "London Longevity",
     "first_seen_at": "2026-09-26T18:36:46.744Z"
+  },
+  "evt-JrM4OvWABePIEHb": {
+    "name": "Lana Citron : A Creative Writing Workshop",
+    "host": "Mason & Fifth",
+    "first_seen_at": "2026-12-18T18:03:10.896Z",
+    "first_alerted_at": "2026-12-18T18:03:13.524Z"
   },
   "evt-jRrTg3mcvSTUUsD": {
     "name": "Agentic A.I. Private Dinner",
@@ -6311,6 +6323,11 @@
     "first_seen_at": "2026-11-10T18:56:35.854Z",
     "first_alerted_at": "2026-11-10T18:56:37.369Z"
   },
+  "evt-PWPriXoqfTcUPur": {
+    "name": "Female Founder Pitch Night",
+    "host": "networkd",
+    "first_seen_at": "2026-12-18T18:03:10.896Z"
+  },
   "evt-PWu0Wy64LSTIOcj": {
     "name": "AIDevCamp 2026 Agentic Hackathon | GDG London",
     "host": "GDG London",
@@ -8118,6 +8135,12 @@
     "name": "Founders Coworking: Builders, Makers & Solo-preneurs - Kings Cross London - 25 Spaces ONLY",
     "first_seen_at": "2026-07-05T20:01:15.022Z",
     "first_alerted_at": "2026-07-05T20:01:16.788Z"
+  },
+  "evt-W9Ln48firPhjSDh": {
+    "name": "Novabook's New Year Founders Drinks",
+    "host": "Novabook",
+    "first_seen_at": "2026-12-18T18:03:10.896Z",
+    "first_alerted_at": "2026-12-18T18:03:13.524Z"
   },
   "evt-wA382H0a3tfjS3E": {
     "name": "SEV0 - The reliability conference (LDN)",
