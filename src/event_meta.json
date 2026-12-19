@@ -579,6 +579,12 @@
     "first_seen_at": "2026-09-09T20:00:32.009Z",
     "first_alerted_at": "2026-09-09T20:00:34.730Z"
   },
+  "evt-3tFzFxZAFr8NALA": {
+    "name": "Paper Club #9: A Year in World Models for Robotics",
+    "host": "Robot Learning Collective",
+    "first_seen_at": "2026-12-19T05:56:25.728Z",
+    "first_alerted_at": "2026-12-19T05:56:26.961Z"
+  },
   "evt-3THjyDM88FItmPg": {
     "name": "Arc Accelerator Meetup & Workshop",
     "first_seen_at": "2026-07-15T18:42:33.488Z",
@@ -4709,6 +4715,12 @@
     "name": "Coworking w/Laylight",
     "host": "Laylight",
     "first_seen_at": "2026-11-16T10:59:58.340Z"
+  },
+  "evt-KfC3CVHuChQ3gXJ": {
+    "name": "AI Breakfast Club: Can AI Help Cure Cancer?",
+    "host": "Twin Path Ventures",
+    "first_seen_at": "2026-12-19T05:56:25.728Z",
+    "first_alerted_at": "2026-12-19T05:56:26.961Z"
   },
   "evt-KFMoWLwQIBjVCet": {
     "name": "Build with AI: A Hands-on Lab for Product, Design & Innovation Teams",
