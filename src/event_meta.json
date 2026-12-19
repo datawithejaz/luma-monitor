@@ -2726,6 +2726,12 @@
     "host": "Superteam",
     "first_seen_at": "2026-09-06T18:35:15.817Z"
   },
+  "evt-e0822D0ZZH7FpU5": {
+    "name": "EA Blogging Prize Hackathon",
+    "host": "Impact First",
+    "first_seen_at": "2026-12-19T11:22:44.832Z",
+    "first_alerted_at": "2026-12-19T11:22:46.311Z"
+  },
   "evt-E3444OznibfGroO": {
     "name": "FuN Hackathon",
     "first_seen_at": "2026-08-18T16:50:21.772Z",
@@ -2907,6 +2913,12 @@
     "host": "Personal",
     "first_seen_at": "2026-11-10T18:56:35.854Z",
     "first_alerted_at": "2026-11-10T18:56:37.369Z"
+  },
+  "evt-ETphNPfvLdDEhTJ": {
+    "name": "Workshop: Turning What You Know Into a Book with Miranda West, Do Books",
+    "host": "Marker",
+    "first_seen_at": "2026-12-19T11:22:44.832Z",
+    "first_alerted_at": "2026-12-19T11:22:46.311Z"
   },
   "evt-euUItKVI5WHemaf": {
     "name": "Morning Masterclass | Before You Sign - What every founder should know about investment terms and negotiation",
@@ -5741,6 +5753,12 @@
     "first_seen_at": "2026-11-11T18:30:10.131Z",
     "first_alerted_at": "2026-11-11T18:30:11.605Z"
   },
+  "evt-nyxc68cQ3MFqhFZ": {
+    "name": "Workshop: Writing as Medicine with Annie May Rice",
+    "host": "Marker",
+    "first_seen_at": "2026-12-19T11:22:44.832Z",
+    "first_alerted_at": "2026-12-19T11:22:46.311Z"
+  },
   "evt-nYZRTzHFoC3idXR": {
     "name": "GTM After Dark: Talks, Drinks & Founders",
     "host": "Personal",
@@ -7456,6 +7474,12 @@
     "host": "London Effective Giving Community",
     "first_seen_at": "2026-12-08T08:09:36.209Z"
   },
+  "evt-tqHRCTXNWdJt3xD": {
+    "name": "Workshop: Building a Writing Practice That Sticks with Annie Steele",
+    "host": "Marker",
+    "first_seen_at": "2026-12-19T11:22:44.832Z",
+    "first_alerted_at": "2026-12-19T11:22:46.311Z"
+  },
   "evt-TQvNFa34cv38qIA": {
     "name": "TRD: London Startups Operator RunClub & Social",
     "host": "The Run Down: Operators Runclub",
@@ -8625,6 +8649,12 @@
     "name": "Stripe padel club",
     "host": "Stripe Startups",
     "first_seen_at": "2026-09-23T06:49:57.780Z"
+  },
+  "evt-xw17DyC4XCEmL0j": {
+    "name": "Workshop: Finding Your Voice with Emily Ash Powell",
+    "host": "Marker",
+    "first_seen_at": "2026-12-19T11:22:44.832Z",
+    "first_alerted_at": "2026-12-19T11:22:46.311Z"
   },
   "evt-Xw86rGPOdLxygNR": {
     "name": "Navigating Polarisation about Tech",
