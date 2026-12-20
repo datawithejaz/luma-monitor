@@ -1055,6 +1055,12 @@
     "first_seen_at": "2026-11-24T00:30:07.307Z",
     "first_alerted_at": "2026-11-24T00:30:08.301Z"
   },
+  "evt-75NhamO6XFnHQkm": {
+    "name": "START Student Breakfast with Earlybird VC",
+    "host": "Gradient Descending",
+    "first_seen_at": "2026-12-20T12:55:14.073Z",
+    "first_alerted_at": "2026-12-20T12:55:17.135Z"
+  },
   "evt-78x2F7z5K5TWemG": {
     "name": "Pitch Night",
     "host": "Lumina House",
@@ -8441,6 +8447,12 @@
     "first_seen_at": "2026-10-02T16:43:18.365Z",
     "first_alerted_at": "2026-10-02T16:43:19.714Z"
   },
+  "evt-x2PoSCWILvqxI3M": {
+    "name": "AI Powerup Workshop - 21 December 2026",
+    "host": "Frontier AI Summit Series",
+    "first_seen_at": "2026-12-20T12:55:14.073Z",
+    "first_alerted_at": "2026-12-20T12:55:17.135Z"
+  },
   "evt-x4ACIdAEdwp4in2": {
     "name": "Internet Icons: Jeffrey Veen",
     "host": "Granola",
@@ -8554,6 +8566,12 @@
     "host": "The Run Down: Operators Runclub",
     "first_seen_at": "2026-10-24T19:50:16.779Z",
     "first_alerted_at": "2026-10-24T19:50:19.698Z"
+  },
+  "evt-XjpFE5eYrmsjxbF": {
+    "name": "AI Conversations - End of Year Christmas Meetup 21 Dec 26 6:30pm -10pm",
+    "host": "Frontier AI Summit Series",
+    "first_seen_at": "2026-12-20T12:55:14.073Z",
+    "first_alerted_at": "2026-12-20T12:55:17.135Z"
   },
   "evt-XJpn0Yd99Gjm5fA": {
     "name": "Founder Nation: Breakie @ The Savoy (For Tech Founders)",
