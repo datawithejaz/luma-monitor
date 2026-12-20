@@ -4723,6 +4723,12 @@
     "first_seen_at": "2026-08-02T01:11:40.525Z",
     "first_alerted_at": "2026-08-02T01:11:42.308Z"
   },
+  "evt-KDyPMBBtAmZ1dn9": {
+    "name": "Legal Networks & British-Kazakh Law Association (BKLA) Kazakhstan Week Dinner",
+    "host": "Legal Networks AI",
+    "first_seen_at": "2026-12-20T23:54:14.496Z",
+    "first_alerted_at": "2026-12-20T23:54:17.141Z"
+  },
   "evt-KedP8fanI87cdQU": {
     "name": "Founders Playbook: Build your first team",
     "host": "Proximo Ventures",
@@ -5770,6 +5776,12 @@
     "host": "Marker",
     "first_seen_at": "2026-12-19T11:22:44.832Z",
     "first_alerted_at": "2026-12-19T11:22:46.311Z"
+  },
+  "evt-NyYeH981y3RVh6I": {
+    "name": "\"How I Market this\" Health & Wellness panel & networking event with complementary Headshots : CMO Circle.",
+    "host": "The CMO Circle",
+    "first_seen_at": "2026-12-20T23:54:14.496Z",
+    "first_alerted_at": "2026-12-20T23:54:17.141Z"
   },
   "evt-nYZRTzHFoC3idXR": {
     "name": "GTM After Dark: Talks, Drinks & Founders",
@@ -7520,6 +7532,12 @@
     "host": "The Run Down: Operators Runclub",
     "first_seen_at": "2026-10-24T19:50:16.779Z"
   },
+  "evt-trtpmqtA5SOiFvO": {
+    "name": "Founders & Builders London",
+    "host": "e2vc",
+    "first_seen_at": "2026-12-20T23:54:14.496Z",
+    "first_alerted_at": "2026-12-20T23:54:17.141Z"
+  },
   "evt-TrViCCEst0fpCFJ": {
     "name": "Ship & Chips: Open Tech/AI Demos",
     "first_seen_at": "2026-07-15T18:42:33.488Z",
@@ -8126,6 +8144,12 @@
     "name": "founder coworking + pizza night",
     "first_seen_at": "2026-09-01T16:34:38.391Z",
     "first_alerted_at": "2026-09-01T16:34:39.609Z"
+  },
+  "evt-vviefpCwx1sESnK": {
+    "name": "Service Design Dinner & Panel",
+    "host": "Hard Problems",
+    "first_seen_at": "2026-12-20T23:54:14.496Z",
+    "first_alerted_at": "2026-12-20T23:54:17.141Z"
   },
   "evt-vw9yQbOl9wBMqek": {
     "name": "Hiring during the Hypergrowth",
