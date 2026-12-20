@@ -6665,11 +6665,23 @@
     "first_seen_at": "2026-12-17T05:44:37.950Z",
     "first_alerted_at": "2026-12-17T05:44:39.135Z"
   },
+  "evt-r2fQtBONicsFYGe": {
+    "name": "LLHS x Met Police: Cyber Escape Room",
+    "host": "Personal",
+    "first_seen_at": "2026-12-20T20:44:20.503Z",
+    "first_alerted_at": "2026-12-20T20:44:22.845Z"
+  },
   "evt-R5XwQJgZBuhmng3": {
     "name": "Merry Shipmas · London",
     "host": "MERRY SHIPMAS 🎄",
     "first_seen_at": "2026-11-25T22:45:18.685Z",
     "first_alerted_at": "2026-11-25T22:45:20.408Z"
+  },
+  "evt-rAdSVuGLm1q0RdK": {
+    "name": "Winter Afternoon Walk in Hyde Park, a meetup for singles: peony.social",
+    "host": "staaake",
+    "first_seen_at": "2026-12-20T20:44:20.503Z",
+    "first_alerted_at": "2026-12-20T20:44:22.845Z"
   },
   "evt-RaGAmUhYOxTCqGZ": {
     "name": "Founder Cowork Club [UNFACILITATED]",
@@ -8236,6 +8248,12 @@
     "first_seen_at": "2026-11-11T18:30:10.131Z",
     "first_alerted_at": "2026-11-11T18:30:11.605Z"
   },
+  "evt-wdmXDtiwClfWSCS": {
+    "name": "Startup Coalition AI Opportunities Summit 2027",
+    "host": "Personal",
+    "first_seen_at": "2026-12-20T20:44:20.503Z",
+    "first_alerted_at": "2026-12-20T20:44:22.845Z"
+  },
   "evt-WdoJtojy1nfzSSm": {
     "name": "Newspeak House Constitutional Convention (Day 2 of 2)",
     "host": "Newspeak House",
@@ -8499,6 +8517,12 @@
     "host": "The AI Floor",
     "first_seen_at": "2026-11-02T20:17:11.458Z",
     "first_alerted_at": "2026-11-02T20:17:14.155Z"
+  },
+  "evt-XAfpJen3X4ABhzK": {
+    "name": "A breakfast for technology leaders on AI in 2027",
+    "host": "Dragonfly",
+    "first_seen_at": "2026-12-20T20:44:20.503Z",
+    "first_alerted_at": "2026-12-20T20:44:22.845Z"
   },
   "evt-xAuGVHZUB1QXXUJ": {
     "name": "Trivia Night with Sonder x ABRC",
