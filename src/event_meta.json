@@ -266,6 +266,12 @@
     "first_seen_at": "2026-12-18T21:52:49.134Z",
     "first_alerted_at": "2026-12-18T21:52:50.606Z"
   },
+  "evt-1vaVIl3CSo3IeKE": {
+    "name": "Builders & Brews: Hack Edition London",
+    "host": "Builders & Brews",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.047Z"
+  },
   "evt-1WE8fLDfKUFF6AH": {
     "name": "Creative Machines #2 | Hosted by Dessn",
     "first_seen_at": "2026-08-12T15:37:54.176Z",
@@ -361,6 +367,12 @@
     "name": "An AI x Design Evening",
     "first_seen_at": "2026-08-07T19:55:05.559Z",
     "first_alerted_at": "2026-08-07T19:55:07.603Z"
+  },
+  "evt-2LaWtui5YKdrZrz": {
+    "name": "Ai Salon: Entrepreneurship in Ai Safety [LONDON]",
+    "host": "Personal",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.961Z"
   },
   "evt-2LAZgzyoEA0Uwhs": {
     "name": "AI with Python, Week 2: Put AI Models to the test",
@@ -734,6 +746,11 @@
     "first_seen_at": "2026-09-06T18:35:15.817Z",
     "first_alerted_at": "2026-09-06T18:35:17.743Z"
   },
+  "evt-4noRlXqWhuG6IsH": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
+  },
   "evt-4O3PPvSXgRJSSkF": {
     "name": "London L&D Shakers Meetup #46",
     "host": "L&D Shakers London",
@@ -857,6 +874,11 @@
     "host": "London Live Coding?",
     "first_seen_at": "2026-10-10T09:04:24.325Z",
     "first_alerted_at": "2026-10-10T09:04:25.930Z"
+  },
+  "evt-5n9NTOYHz73XCWx": {
+    "name": "ADHD Community Event - London",
+    "host": "Creative Minds Alliance",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
   },
   "evt-5Q9dAYpobKMxdQE": {
     "name": "Design Engineering Night #9",
@@ -1415,6 +1437,12 @@
     "first_seen_at": "2026-12-17T21:32:33.408Z",
     "first_alerted_at": "2026-12-17T21:32:34.832Z"
   },
+  "evt-9HGqULPxHBJIc6L": {
+    "name": "The Marketing Meetup IRL: London Brixton",
+    "host": "🇬🇧 The Marketing Meetup",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.047Z"
+  },
   "evt-9Nk75MW20mSAaz0": {
     "name": "Daytona AI Builders - London, July 2026",
     "first_seen_at": "2026-07-15T18:42:33.488Z",
@@ -1442,6 +1470,11 @@
     "name": "Lychee's Startup Games Night",
     "host": "Lychee",
     "first_seen_at": "2026-11-10T18:56:35.854Z"
+  },
+  "evt-9vDZTAC3gqxJxXD": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
   },
   "evt-9wIgw4wVbxvt4Io": {
     "name": "Agentic AI & Technology: Beyond Automation",
@@ -2738,6 +2771,12 @@
     "host": "Superteam",
     "first_seen_at": "2026-09-06T18:35:15.817Z"
   },
+  "evt-dZyA5PTydHgvTbd": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.047Z"
+  },
   "evt-e0822D0ZZH7FpU5": {
     "name": "EA Blogging Prize Hackathon",
     "host": "Impact First",
@@ -2873,6 +2912,12 @@
     "name": "Co-Working Fridays : London Chapter",
     "host": "Superteam",
     "first_seen_at": "2026-09-06T18:35:15.817Z"
+  },
+  "evt-emLD6aBBF2OtMVi": {
+    "name": "Techletes London: Continual Learning (Workout to Workshop)",
+    "host": "LLMCamp",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.047Z"
   },
   "evt-EnEVxKFzG2DBbV1": {
     "name": "Pre-Seed to Series A Founders Dinner",
@@ -3049,6 +3094,11 @@
     "first_seen_at": "2026-10-09T19:47:53.595Z",
     "first_alerted_at": "2026-10-09T19:47:56.547Z"
   },
+  "evt-F5DlBndv156Ec4N": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
+  },
   "evt-f5dyVMHqx3GmqUT": {
     "name": "CAD & Cure: 3D Design & Silicone Molding Workshop",
     "host": "KCL SynBioTech 2026/27",
@@ -3106,6 +3156,16 @@
     "host": "PropTech Connect Europe 2026",
     "first_seen_at": "2026-09-04T21:54:13.212Z",
     "first_alerted_at": "2026-09-04T21:54:14.661Z"
+  },
+  "evt-FDO3UMTiHYElS7o": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
+  },
+  "evt-fdoCYHU6dKPnlSo": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
   },
   "evt-fE119wgDKAsPHQE": {
     "name": "Build a Game w/JavaFX #4: Your World, Your Rules",
@@ -3314,6 +3374,12 @@
     "name": "First Step: Graduate to AI",
     "first_seen_at": "2026-07-15T18:42:33.488Z",
     "first_alerted_at": "2026-07-15T18:42:36.179Z"
+  },
+  "evt-fSpc5Ayren1SA8E": {
+    "name": "Correm x Corgi: Raising in 2027 – The State of European VC",
+    "host": "Correm",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.047Z"
   },
   "evt-fssEPUaCYYQ1dOH": {
     "name": "Techworking Rooftop Sundowner 🌆",
@@ -4718,6 +4784,12 @@
     "first_seen_at": "2026-09-03T23:36:53.954Z",
     "first_alerted_at": "2026-09-03T23:36:57.130Z"
   },
+  "evt-KAzzrID1zO4vObF": {
+    "name": "ADHD Community Event - London",
+    "host": "Creative Minds Alliance",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.961Z"
+  },
   "evt-KDP5OfJAeLlxhJA": {
     "name": "Healthtech: Built Different | Networking & Pizza (6-8PM)",
     "host": "Assuric",
@@ -5376,6 +5448,11 @@
     "name": "Arc Blockrun Workshop",
     "first_seen_at": "2026-07-15T18:42:33.488Z",
     "first_alerted_at": "2026-07-15T18:42:36.179Z"
+  },
+  "evt-mmbrEEU3bxhGX1W": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
   },
   "evt-MMRCEwpdkTHRTOP": {
     "name": "Offland : Travel Folio Workshop",
@@ -6626,6 +6703,11 @@
     "first_seen_at": "2026-11-12T08:00:17.663Z",
     "first_alerted_at": "2026-11-12T08:00:21.116Z"
   },
+  "evt-QuyyTSvGgzgNoEA": {
+    "name": "ADHD Community Event - London",
+    "host": "Creative Minds Alliance",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
+  },
   "evt-QVKreNWEiGBVjOd": {
     "name": "Fem Grind",
     "host": "Rare Founders Calendar",
@@ -7703,6 +7785,12 @@
     "first_seen_at": "2026-10-22T17:50:33.417Z",
     "first_alerted_at": "2026-10-22T17:50:37.468Z"
   },
+  "evt-u9QptJMYGzU1oFU": {
+    "name": "TMM Conference: Campfire Stories",
+    "host": "🇬🇧 The Marketing Meetup",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.047Z"
+  },
   "evt-UAe1KjIWVcXJB7L": {
     "name": "Monad Blitz London Hackathon",
     "first_seen_at": "2026-07-15T18:42:33.488Z",
@@ -8054,6 +8142,11 @@
     "name": "Tools for Live-coding Music",
     "first_seen_at": "2026-07-17T18:16:18.213Z",
     "first_alerted_at": "2026-07-17T18:16:19.761Z"
+  },
+  "evt-vJHHXZVH95U8ynw": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
   },
   "evt-vkdQRtP1d7XM0F3": {
     "name": "TypeScript AI: The only conference for TypeScript AI developers | In-person + Online",
@@ -8711,6 +8804,12 @@
     "first_seen_at": "2026-09-21T12:53:11.915Z",
     "first_alerted_at": "2026-09-21T12:53:14.605Z"
   },
+  "evt-xSFEFhLWJlHYtFe": {
+    "name": "Voice AI in Healthcare: From Ambient Scribing to Voice Agents",
+    "host": "Deepgram",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.047Z"
+  },
   "evt-xt0y35G5tothIHL": {
     "name": "Local AI Speedrun: Biggest Model, Smallest Box",
     "host": "Encode Club",
@@ -8791,6 +8890,11 @@
     "host": "RealTime Mandarin Calendar",
     "first_seen_at": "2026-09-07T19:15:05.699Z",
     "first_alerted_at": "2026-09-07T19:15:07.801Z"
+  },
+  "evt-Y1rRE6lS3KPIs9F": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
   },
   "evt-Y24EZtKibF3nD1k": {
     "name": "Pathfounders Winter Party | An Evening for Europe’s Tech Builders",
@@ -9124,6 +9228,17 @@
     "host": "Dust",
     "first_seen_at": "2026-09-15T18:56:18.694Z",
     "first_alerted_at": "2026-09-15T18:56:20.345Z"
+  },
+  "evt-ZBoOrHTJnLFgCxm": {
+    "name": "Builders Hackathon",
+    "host": "Personal",
+    "first_seen_at": "2026-12-21T19:35:52.991Z",
+    "first_alerted_at": "2026-12-21T19:35:54.047Z"
+  },
+  "evt-zBWtcbum0tb2Wc7": {
+    "name": "Weekly football 7-aside by Granola!",
+    "host": "Granola",
+    "first_seen_at": "2026-12-21T19:35:52.991Z"
   },
   "evt-zcjC9jk4l17Izdh": {
     "name": "Marker Writers Meetup",
