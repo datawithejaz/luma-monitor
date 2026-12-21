@@ -3072,6 +3072,12 @@
     "host": "Antidote",
     "first_seen_at": "2026-11-19T17:43:00.099Z"
   },
+  "evt-FBbpWLh9DCojexY": {
+    "name": "AI Conversations - New Year Special 11 Jan 2027 6:30pm -10pm",
+    "host": "Frontier AI Summit Series",
+    "first_seen_at": "2026-12-21T09:53:31.830Z",
+    "first_alerted_at": "2026-12-21T09:53:32.999Z"
+  },
   "evt-FbIyzpCKfSNYtUU": {
     "name": "Canary Wharf's Biggest Night for Women in Business",
     "host": "CW Female Entrepreneurs Community",
@@ -6665,6 +6671,12 @@
     "first_seen_at": "2026-11-10T11:51:50.236Z",
     "first_alerted_at": "2026-11-10T11:51:56.416Z"
   },
+  "evt-QzKtaxoE8oQcHAl": {
+    "name": "London Business Show 2027",
+    "host": "Fetch.ai Innovation Lab",
+    "first_seen_at": "2026-12-21T09:53:31.830Z",
+    "first_alerted_at": "2026-12-21T09:53:32.999Z"
+  },
   "evt-R1T3FoigSaT4BA6": {
     "name": "Omarchy London Meetup 002",
     "host": "Personal",
@@ -8879,6 +8891,12 @@
     "name": "Stripe padel club",
     "host": "Stripe Startups",
     "first_seen_at": "2026-09-23T06:49:57.780Z"
+  },
+  "evt-yGVDoCrp5CFEj0e": {
+    "name": "AI Powerup Workshop - 11 January 2027",
+    "host": "Frontier AI Summit Series",
+    "first_seen_at": "2026-12-21T09:53:31.830Z",
+    "first_alerted_at": "2026-12-21T09:53:32.999Z"
   },
   "evt-YH2wzaFok65vcBx": {
     "name": "freeCodeCamp x Encode | AI - Workshop: Hermes Agent w/ your Local LLM models such as Qwen, Deepseek, etc",
