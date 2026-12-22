@@ -4119,6 +4119,12 @@
     "first_seen_at": "2026-08-27T15:15:24.435Z",
     "first_alerted_at": "2026-08-27T15:15:27.179Z"
   },
+  "evt-i3oUBZpRA3wySbr": {
+    "name": "Lovable Hackathon with LSE Generate And YFL",
+    "host": "Personal",
+    "first_seen_at": "2026-12-22T01:51:43.793Z",
+    "first_alerted_at": "2026-12-22T01:51:46.101Z"
+  },
   "evt-I57dlIwGT4C1EjJ": {
     "name": "Ideas Exchange: Session 2 | Why We Build",
     "host": "Nourishment Events Calendar",
@@ -6044,6 +6050,11 @@
     "first_seen_at": "2026-09-21T18:22:04.997Z",
     "first_alerted_at": "2026-09-21T18:22:06.368Z"
   },
+  "evt-oKxrz5BBQXiaYu8": {
+    "name": "Founder Nation: Breakie @ The Savoy",
+    "host": "Founder Nation",
+    "first_seen_at": "2026-12-22T01:51:43.793Z"
+  },
   "evt-ol86N1qmbtqmTck": {
     "name": "Bi-Monthly Strategy Sprint (Mar'27) + Social",
     "host": "London Effective Giving Community",
@@ -6356,6 +6367,12 @@
     "name": "AI x Crypto: Innovation, Efficiency and Staying Safe in a New Digital Economy",
     "first_seen_at": "2026-08-18T17:46:19.403Z",
     "first_alerted_at": "2026-08-18T17:46:24.012Z"
+  },
+  "evt-PgRBctcQXNsOc22": {
+    "name": "Founder Nation: Breakie @ The Savoy",
+    "host": "Founder Nation",
+    "first_seen_at": "2026-12-22T01:51:43.793Z",
+    "first_alerted_at": "2026-12-22T01:51:46.101Z"
   },
   "evt-PGWwGT29Y78lgsA": {
     "name": "ALFRD Hackathon: Building the financial infrastructure of tomorrow",
@@ -8797,6 +8814,12 @@
   "evt-XOq1iwhxvl5YFQ6": {
     "name": "TRD: London Startups Operator RunClub & Social",
     "first_seen_at": "2026-09-03T15:12:11.511Z"
+  },
+  "evt-xOSAmhFknVxkNhz": {
+    "name": "High Speed, High Craft: The Power of Context",
+    "host": "Granola",
+    "first_seen_at": "2026-12-22T01:51:43.793Z",
+    "first_alerted_at": "2026-12-22T01:51:46.101Z"
   },
   "evt-xQlyMywDHqMAgNR": {
     "name": "Women Tech Leaders #6 The AI Leadership Gap: Who's Really Being Left Behind?",
