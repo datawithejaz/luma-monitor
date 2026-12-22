@@ -2547,6 +2547,12 @@
     "host": "Rare Founders Calendar",
     "first_seen_at": "2026-11-16T20:53:14.248Z"
   },
+  "evt-DCEbeva3eV8v9Xv": {
+    "name": "Founder's Matchmaking: Where Medicine Meets Tech & Business",
+    "host": "CityVentures",
+    "first_seen_at": "2026-12-22T15:48:37.337Z",
+    "first_alerted_at": "2026-12-22T15:48:38.605Z"
+  },
   "evt-DChfzcho6HREyMh": {
     "name": "Builders Club #06",
     "host": "Light",
@@ -4381,6 +4387,12 @@
     "host": "Offline Women",
     "first_seen_at": "2026-11-10T11:51:50.236Z",
     "first_alerted_at": "2026-11-10T11:51:56.416Z"
+  },
+  "evt-irCLZjGMWZMqiE4": {
+    "name": "Executive Drinks Reception",
+    "host": "Codurance",
+    "first_seen_at": "2026-12-22T15:48:37.337Z",
+    "first_alerted_at": "2026-12-22T15:48:38.605Z"
   },
   "evt-isLdUlifxGywJAe": {
     "name": "Stripe padel club",
